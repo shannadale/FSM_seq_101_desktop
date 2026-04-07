@@ -1,0 +1,34 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vclk_div
+!s110 1775525572
+!i10b 1
+!s100 Y62g@JARFCKzY;h>6AY;=1
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+II>KGmV2@R=n6IVXO@`[zF1
+VDg1SIo80bB@j0V0VzS_@n1
+dC:/Users/USER/Desktop/FSM_demo/FSM_seq_101/clk_div
+w1775525571
+8C:/Users/USER/Desktop/FSM_demo/FSM_seq_101/clk_div/clk_div.v
+FC:/Users/USER/Desktop/FSM_demo/FSM_seq_101/clk_div/clk_div.v
+!i122 0
+L0 16 23
+OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1775525572.000000
+!s107 C:/Users/USER/Desktop/FSM_demo/FSM_seq_101/clk_div/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/USER/Desktop/FSM_demo/FSM_seq_101/clk_div/clk_div.v|
+!i113 1
+o-work work
+tCvgOpt 0

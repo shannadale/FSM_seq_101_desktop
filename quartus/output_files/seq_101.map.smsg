@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at clk_div.v(30): always construct contains both blocking and non-blocking assignments File: C:/Users/USER/Desktop/FSM_demo/FSM_seq_101/clk_div/clk_div.v Line: 30
